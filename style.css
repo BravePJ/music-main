@@ -24,19 +24,18 @@ display: inline;
 margin: 0 15px;
 }
 header nav ul li a {
-color: #fff;
+color: white;
 text-decoration: none;
 font-weight: bold;
 }
 #hero {
-background: url('hero-image.jpg') no-repeat
-center center/cover;
+background: url("images/cup-of-joe-nyc-show-ftr-1600x838.jpg") no-repeat center/cover;
 height: 500px;
 display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
-color: #fff;
+color: black;
 text-align: center;
 }
 #hero h1 {
